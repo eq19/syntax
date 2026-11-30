@@ -51,16 +51,7 @@ runs:
       if: ${{ env.JOBS_ID == 3 }}
       id: exponentiation
       with:
-        hub_username: ${{ inputs.docker_hub_username }}
-        hub_password: ${{ inputs.docker_hub_password }}
-        failure_status: ${{ inputs.failure_status }}
-        hub_token: ${{ inputs.docker_hub_token }}
-        credentials: ${{ inputs.credentials }}
-        action_path: ${{ github.action_path }}
-        image_name: ${{ inputs.image_name }}
-        api_secret: ${{ inputs.api_secret }}
-        api_key: ${{ inputs.api_key }}
-        token: ${{ inputs.token }}
+        pauli_sum: ${{ inputs.pauli_sum }}
 
     - name: Profiling Feedback
       uses: eq19/eq19/.github/actions/4-identition/5-syntax@v2
